@@ -1,0 +1,12 @@
+.container2 {
+    background-color: rgba(202, 20, 57, 0.862);
+    border-radius: 18px;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+}

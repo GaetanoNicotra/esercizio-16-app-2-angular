@@ -1,0 +1,7 @@
+.container {
+    background-color: darkcyan;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+    color: rgb(234, 234, 234);
+}

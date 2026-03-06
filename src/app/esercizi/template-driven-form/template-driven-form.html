@@ -1,0 +1,43 @@
+<div class="form-template">
+    <h1><u>Template Driven Form</u></h1>
+
+    <form #regForm="ngForm" (ngSubmit)="onSubmit(regForm)" class="form">
+
+        <!-- name -->
+        <div>
+            <label>Nome
+                <input type="text" required name="nome" [(ngModel)]="utente.nome" minlength="3">
+                @if(regForm.controls['nome']?.touched && regForm.controls['nome']?.invalid){
+                <p style="color:red">
+                    Nome obbligatorio (minimo 3 caratteri)
+                </p>}
+            </label>
+        </div>
+
+        <!-- email -->
+        <div>
+            <label>Email
+                <input type="email" required name="email" [(ngModel)]="utente.email">
+                @if(regForm.controls['email']?.touched && regForm.controls['email']?.invalid){
+                <p style="color:red">
+                    Email non valida
+                </p>}
+            </label>
+        </div>
+
+        <!-- eta -->
+        <div>
+            <label>Eta
+                <input type="number" name="eta" [(ngModel)]="utente.eta" required min="18">
+                @if(regForm.controls['eta']?.touched && regForm.controls['eta']?.invalid){
+                <p style="color:red">
+                    Devi avere almeno 18 anni
+                </p>}
+            </label>
+        </div>
+
+        <!-- bottone -->
+        <button type="submit" [disabled]="regForm.invalid">Registarti</button>
+
+    </form>
+</div>

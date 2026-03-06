@@ -1,0 +1,37 @@
+<section class="container2">
+    <h1><u>Esercizio Directives</u></h1>
+
+    <!-- Direttive Strutturali -->
+    @if(students.length === 0){
+    <h2>Lista vuota!!</h2>
+
+    }@else{
+
+    <ul>
+        @for(item of students; track item; let i=$index){
+
+        <li>{{item.name}} 🟰 {{item.present === false ? 'assente' : 'presente'}} / voto ➡️
+            @switch(true){
+
+            @case(item.grade >= 9){
+            <p>'ottimo'</p>
+
+            }
+
+            @case(item.grade >= 7){
+            <p>'buono'</p>
+            }
+
+            @case(item.grade >= 6){
+            <p>'sufficiente'</p>
+            }
+
+            @case(item.grade < 6) { <p> 'insufficiente'</p>
+                }
+                }
+        </li>
+        }
+    </ul>
+
+    }
+</section>

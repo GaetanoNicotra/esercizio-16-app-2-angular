@@ -1,0 +1,22 @@
+<div class="container">
+    <!-- Interpolazione {{}} -->
+    <h1><u>Interpolazione</u></h1>
+    <p>Nome prodotto: {{name}}</p>
+    <p>Nome brand: {{brand}}</p>
+    <p>Prezzo finale : {{finalPrice()}}</p>
+    <p>I tags sono. {{tags.join(', ')}}</p>
+
+    <!-- Property Binding -->
+    <h1><u>Property Binding</u></h1>
+    <img [src]="imageUrl">
+
+    <!-- Event Binding -->
+    <h1><u>Event Binding</u></h1>
+    <button (click)="compra()">Acquista</button>
+    <p>Disponibile? {{available}}</p>
+
+    <!-- Two-Way Binding -->
+    <h1><u>Two-Way Binding</u></h1>
+    <input type="text" [(ngModel)]="name">
+    <p>Il titolo cambia: {{name}}</p>
+</div>
