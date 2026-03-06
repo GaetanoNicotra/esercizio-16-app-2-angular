@@ -1,0 +1,14 @@
+<div class="container">
+    <h1><u>Esercizio 2 Signals</u></h1>
+
+    <div>
+        <h2>Inserisci il tuo valore</h2>
+        <input type="number" (input)="updatePrezzo($event)" [value]="prezzoNetto()">
+
+        <p>Il prezzo netto è : {{prezzoNetto()}} euro</p>
+
+        <p>L'iva è : {{aliquotaIva()}} %</p>
+
+        <p>Il prezzo Lordo è: {{prezzoLordo()}} euro</p>
+    </div>
+</div>

@@ -9,3 +9,11 @@
 .verde {
     background-color: green;
 }
+
+.container {
+    background-color: rgb(179, 179, 179);
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    margin: 20px 0;
+}
