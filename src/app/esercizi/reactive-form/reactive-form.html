@@ -1,5 +1,43 @@
-<h1>Reactive Form</h1>
+<div class="form-container">
+    <h2><u>Reactive Form</u></h2>
 
-<form>
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
 
-</form>
+        <div class="form-group">
+            <label for="oggetto">Oggetto (obbligatorio):</label>
+            <input id="oggetto" type="text" formControlName="oggetto">
+        </div>
+
+        <div class="form-group">
+            <label for="messaggio">Messaggio (min. 10 caratteri):</label>
+            <textarea id="messaggio" formControlName="messaggio"></textarea>
+
+            <div class="char-count">
+                <span
+                    [ngClass]="{'error-text': contactForm.get('messaggio')?.invalid && contactForm.get('messaggio')?.dirty}">
+                    {{ contactForm.get('messaggio')?.value?.length || 0 }}/10 caratteri
+                </span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="urgenza">Urgenza:</label>
+            <select id="urgenza" formControlName="urgenza">
+                <option value="bassa">Bassa</option>
+                <option value="media">Media</option>
+                <option value="alta">Alta</option>
+            </select>
+        </div>
+
+        <button type="submit" [disabled]="contactForm.invalid">Invia</button>
+    </form>
+
+    <hr *ngIf="datiInviati">
+
+    <div *ngIf="datiInviati" class="result-box">
+        <h3>Dati Ricevuti:</h3>
+        <p><strong>Oggetto:</strong> {{ datiInviati.oggetto }}</p>
+        <p><strong>Messaggio:</strong> {{ datiInviati.messaggio }}</p>
+        <p><strong>Urgenza:</strong> {{ datiInviati.urgenza }}</p>
+    </div>
+</div>
