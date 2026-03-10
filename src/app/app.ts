@@ -7,6 +7,7 @@ import { ReactiveForm } from './esercizi/reactive-form/reactive-form';
 import { TrafficLightComponent } from './esercizi/traffic-light-component/traffic-light-component';
 import { PriceComponent } from './esercizi/price-component/price-component';
 
+
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, ProductCard, StudentiListComponent, TemplateDrivenForm, ReactiveForm, TrafficLightComponent, PriceComponent],
