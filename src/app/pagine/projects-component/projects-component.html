@@ -1,0 +1,25 @@
+<h1>Lista dei progetti</h1>
+
+<nav>
+    <a routerLink="/projects/1" routerLinkActive="active">Progetto 1</a> |
+    <a routerLink="/projects/2" routerLinkActive="active">Progetto 2</a> |
+    <a routerLink="/projects/3" routerLinkActive="active">Progetto 3</a>
+</nav>
+
+<hr>
+
+<div class="details-container">
+    @if (id()) {
+    @if (progettoSelezionato()) {
+    <div style="border: 1px solid #ccc; padding: 20px; margin-top: 20px;">
+        <h2>Dettagli Progetto</h2>
+        <p><b>Nome:</b> {{ progettoSelezionato()?.nome }}</p>
+        <p><b>Descrizione:</b> {{ progettoSelezionato()?.descrizione }}</p>
+    </div>
+    } @else {
+    <p style="color: red;">⚠️ Progetto con ID "{{ id() }}" non trovato!</p>
+    }
+    } @else {
+    <p>Seleziona un progetto sopra per vederne i dettagli.</p>
+    }
+</div>
