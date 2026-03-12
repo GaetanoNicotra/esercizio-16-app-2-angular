@@ -6,10 +6,11 @@ import { TemplateDrivenForm } from '../../esercizi/template-driven-form/template
 import { ReactiveForm } from '../../esercizi/reactive-form/reactive-form';
 import { TrafficLightComponent } from '../../esercizi/traffic-light-component/traffic-light-component';
 import { PriceComponent } from '../../esercizi/price-component/price-component';
+import { UsersComponent } from '../../users-component/users-component';
 
 @Component({
   selector: 'app-home-component',
-  imports: [RouterLink, ProductCard, StudentiListComponent, TemplateDrivenForm, ReactiveForm, TrafficLightComponent, PriceComponent],
+  imports: [RouterLink, ProductCard, StudentiListComponent, TemplateDrivenForm, ReactiveForm, TrafficLightComponent, PriceComponent, UsersComponent],
   templateUrl: './home-component.html',
   styleUrl: './home-component.css',
 })
